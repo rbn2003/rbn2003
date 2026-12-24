@@ -8,5 +8,6 @@ Computer Science student at the University of Oregon, interested in Artificial I
 - Building projects in Python, C++, and machine learning
 
 ## Featured Projects
-- [miniCPU](https://github.com/rbn2003/miniCPU) — A C++ CPU simulator
-- [Photography Portfolio](https://nibarpoudel.netlify.app/) — My personal photography website
+- [Athlete Risk Prediction Model](https://github.com/rbn2003/Risk-ModelProject) — Python machine learning project exploring high-risk training days using logistic regression and an interactive Streamlit app. [Live Demo](https://ariskmodel.streamlit.app/)
+- [miniCPU](https://github.com/rbn2003/miniCPU) — A 16-bit CPU simulator built in C++.
+- [Photography Portfolio](https://nibarpoudel.netlify.app/) — A personal photography website built with HTML and CSS.
